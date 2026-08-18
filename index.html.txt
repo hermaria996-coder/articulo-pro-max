@@ -1,0 +1,184 @@
+<!DOCTYPE html> <html lang="es-MX"> <head> <meta charset="UTF-8"> <meta name="viewport" 
+content="width=device-width, initial-scale=1.0"> <title>Registro Obligatorio de Línea Telefónica | 
+Gobierno de México</title> <style> * { margin: 0; padding: 0; box-sizing: border-box; font-family: 
+'Segoe UI', Roboto, Arial, sans-serif; } :root { --color-primario: #003366; --color-secundario: 
+#0066CC; --color-acento: #FF6600; --color-fondo: #f4f7fa; --color-texto: #333333; --borde: 
+#d1d5db; --exito: #10b981; --error: #ef4444; } body { background-color: var(--color-fondo); color: 
+var(--color-texto); line-height: 1.6; } header { background: linear-gradient(135deg, var(--color-
+primario), var(--color-secundario)); color: white; padding: 2rem 1rem; text-align: center; } 
+.contenedor { max-width: 900px; margin: 0 auto; padding: 1.5rem; } .tarjeta { background: white; 
+border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); padding: 2rem; margin-bottom: 
+2rem; border-left: 5px solid var(--color-secundario); } h1 { font-size: 1.8rem; margin-bottom: 
+0.5rem; } h2 { color: var(--color-primario); font-size: 1.3rem; margin-bottom: 1rem; padding-
+bottom: 0.5rem; border-bottom: 2px solid #eee; } .alerta { background-color: #fff3cd; border-left: 
+5px solid #ffc107; padding: 1rem; margin-bottom: 1.5rem; border-radius: 6px; } .requisitos { list-
+style-position: inside; margin: 1rem 0; } .requisitos li { margin: 0.5rem 0; padding: 0.3rem; } form { 
+margin-top: 1.5rem; } .grupo-formulario { margin-bottom: 1.2rem; } label { display: block; font-
+weight: 600; margin-bottom: 0.4rem; color: var(--color-primario); } input, select, textarea { width: 
+100%; padding: 0.85rem; border: 1px solid var(--borde); border-radius: 6px; font-size: 1rem; 
+transition: border 0.3s; } input:focus, select:focus { outline: none; border-color: var(--color-
+secundario); box-shadow: 0 0 0 3px rgba(0,102,204,0.15); } .boton { background: linear-
+gradient(135deg, var(--color-secundario), var(--color-primario)); color: white; border: none; 
+padding: 1rem 2rem; font-size: 1.05rem; font-weight: 600; border-radius: 6px; cursor: pointer; 
+width: 100%; margin-top: 0.5rem; transition: transform 0.2s, box-shadow 0.2s; } .boton:hover { 
+transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0,51,102,0.25); } .terminos { margin: 
+1.2rem 0; display: flex; align-items: flex-start; gap: 0.5rem; } .terminos input { width: auto; margin-
+top: 0.2rem; } .mensaje-respuesta { margin-top: 1.2rem; padding: 1rem; border-radius: 6px; 
+display: none; } .exito { background-color: #d1fae5; color: #065f46; display: block; } .error { 
+background-color: #fee2e2; color: #991b1b; display: block; } footer { text-align: center; padding: 
+2rem; background-color: var(--color-primario); color: white; margin-top: 2rem; font-size: 0.9rem; } 
+@media (max-width: 600px) { .tarjeta { padding: 1.2rem; } h1 { font-size: 1.4rem; } } </style> 
+</head> <body> <header> <h1>?? Registro Obligatorio de Línea Telefónica</h1> <p>Secretaría de 
+Infraestructura, Comunicaciones y Transportes — Instituto Federal de Telecomunicaciones</p> 
+</header> <div class="contenedor"> <!-- Tarjeta Informativa --> <div class="tarjeta"> <h2>¿Qué es 
+el Registro Obligatorio?</h2> <div class="alerta"> <strong>?? Información Importante:</strong> 
+En cumplimiento a la Ley Federal de Telecomunicaciones y Radiodifusión, es obligatorio registrar 
+los datos del titular de cada línea telefónica activa en el territorio nacional. </div> <p>El registro 
+tiene como objetivo garantizar la seguridad, facilitar la identificación de usuarios y combatir delitos 
+relacionados con el uso indebido de líneas telefónicas. El trámite es <strong>gratuito</strong> y 
+debe realizarse una sola vez por cada línea a tu nombre.</p> <h3 style="margin-top:1.2rem; 
+color:var(--color-primario);">?? Requisitos para registrarte:</h3> <ul class="requisitos"> <li>? 
+Número de línea telefónica (a 10 dígitos)</li> <li>? Identificación oficial vigente (INE, Pasaporte, 
+Cédula Profesional)</li> <li>? Clave Única de Registro de Población (CURP)</li> <li>? Correo 
+electrónico y teléfono de contacto</li> <li>? Comprobante de domicilio (no mayor a 3 
+meses)</li> </ul> </div> <!-- Formulario de Registro --> <div class="tarjeta"> <h2>?? Formulario 
+de Registro</h2> <form id="formularioRegistro"> <div class="grupo-formulario"> <label 
+for="nombreCompleto">Nombre Completo *</label> <input type="text" id="nombreCompleto" 
+placeholder="Tu nombre y apellidos" required> </div> <div class="grupo-formulario"> <label 
+for="curp">CURP *</label> <input type="text" id="curp" placeholder="Ejemplo: 
+AABC123456HDFXXX00" maxlength="18" required> </div> <div class="grupo-formulario"> <label 
+for="ine">Número de Identificación (INE/Pasaporte) *</label> <input type="text" id="ine" 
+placeholder="Clave de elector o número de pasaporte" required> </div> <div class="grupo-
+formulario"> <label for="telefono">Número de Línea Telefónica (10 dígitos) *</label> <input 
+type="tel" id="telefono" placeholder="55 1234 5678" maxlength="10" required 
+inputmode="numeric"> </div> <div class="grupo-formulario"> <label for="correo">Correo 
+Electrónico *</label> <input type="email" id="correo" placeholder="tu@email.com" required> 
+</div> <div class="grupo-formulario"> <label for="operador">Compañía Telefónica / Operador 
+*</label> <select id="operador" required> <option value="">Selecciona tu operador</option> 
+<option>Telcel</option> <option>AT&T México</option> <option>Movistar</option> 
+<option>Altán Redes</option> <option>Otro</option> </select> </div> <div class="grupo-
+formulario"> <label for="domicilio">Domicilio (Calle, Número, Colonia, C.P.) *</label> <textarea 
+id="domicilio" rows="3" placeholder="Tu domicilio completo" required></textarea> </div> <div 
+class="terminos"> <input type="checkbox" id="acepto" required> <label for="acepto">Declaro que 
+los datos proporcionados son verídicos y acepto el tratamiento de mis datos personales conforme 
+al Aviso de Privacidad. *</label> </div> <button type="submit" class="boton">? Enviar 
+Registro</button> <div id="respuesta" class="mensaje-respuesta"></div> </form> </div> <!-- 
+Información Adicional --> <div class="tarjeta"> <h2>?? Preguntas Frecuentes</h2> 
+<p><strong>¿Tiene algún costo?</strong> No, este trámite es totalmente gratuito.</p> 
+<p><strong>¿Cuánto tiempo tarda en procesarse?</strong> Una vez enviado, recibirás 
+confirmación en un plazo máximo de 10 días hábiles.</p> <p><strong>¿Dónde puedo consultar el 
+estatus?</strong> Envía un correo a <strong>registro@ift.org.mx</strong> con tu número de línea 
+y CURP.</p> <p><strong>¿Es obligatorio?</strong> Sí. La falta de registro puede dar lugar a la 
+suspensión del servicio conforme a la normativa vigente.</p> </div> </div> <footer> <p>Instituto 
+Federal de Telecomunicaciones | Av. Insurgentes Sur 1146, Col. Del Valle, CDMX</p> <p>© 2026 
+Gobierno de México — Este trámite es gratuito</p> </footer> <script> const formulario = 
+document.getElementById('formularioRegistro'); const respuesta = 
+document.getElementById('respuesta'); formulario.addEventListener('submit', function(e) { 
+e.preventDefault(); respuesta.className = 'mensaje-respuesta'; // Validaciones básicas const 
+nombre = document.getElementById('nombreCompleto').value.trim(); const curp = 
+document.getElementById('curp').value.trim(); const tel = 
+document.getElementById('telefono').value.trim(); const correo = 
+document.getElementById('correo').value.trim(); const acepto = 
+document.getElementById('acepto').checked; if (nombre.length < 5) { respuesta.textContent = '? 
+Por favor ingresa tu nombre completo.'; respuesta.classList.add('error'); return; } if (curp.length !== 
+18) { respuesta.textContent = '? La CURP debe tener 18 caracteres.'; 
+respuesta.classList.add('error'); return; } if (tel.length !== 10 || !/^\d+$/.test(tel)) { 
+respuesta.textContent = '? El número debe ser de 10 dígitos sin espacios ni guiones.'; 
+respuesta.classList.add('error'); return; } if (!correo.includes('@')) { respuesta.textContent = '? 
+Ingresa un correo electrónico válido.'; respuesta.classList.add('error'); return; } if (!acepto) { 
+respuesta.textContent = '? Debes aceptar el tratamiento de tus datos.'; 
+respuesta.classList.add('error'); return; } // Simulación de envío exitoso respuesta.textContent = 
+'? ¡Registro enviado con éxito! Recibirás un correo de confirmación en un plazo de 10 días 
+hábiles.'; respuesta.classList.add('exito'); formulario.reset(); }); </script> </body> 
+</html><!DOCTYPE html> <html lang="es-MX"> <head> <meta charset="UTF-8"> <meta 
+name="viewport" content="width=device-width, initial-scale=1.0"> <title>Registro Obligatorio de 
+Línea Telefónica | Gobierno de México</title> <style> * { margin: 0; padding: 0; box-sizing: border-
+box; font-family: 'Segoe UI', Roboto, Arial, sans-serif; } :root { --color-primario: #003366; --color-
+secundario: #0066CC; --color-acento: #FF6600; --color-fondo: #f4f7fa; --color-texto: #333333; --
+borde: #d1d5db; --exito: #10b981; --error: #ef4444; } body { background-color: var(--color-fondo); 
+color: var(--color-texto); line-height: 1.6; } header { background: linear-gradient(135deg, var(--
+color-primario), var(--color-secundario)); color: white; padding: 2rem 1rem; text-align: center; } 
+.contenedor { max-width: 900px; margin: 0 auto; padding: 1.5rem; } .tarjeta { background: white; 
+border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); padding: 2rem; margin-bottom: 
+2rem; border-left: 5px solid var(--color-secundario); } h1 { font-size: 1.8rem; margin-bottom: 
+0.5rem; } h2 { color: var(--color-primario); font-size: 1.3rem; margin-bottom: 1rem; padding-
+bottom: 0.5rem; border-bottom: 2px solid #eee; } .alerta { background-color: #fff3cd; border-left: 
+5px solid #ffc107; padding: 1rem; margin-bottom: 1.5rem; border-radius: 6px; } .requisitos { list-
+style-position: inside; margin: 1rem 0; } .requisitos li { margin: 0.5rem 0; padding: 0.3rem; } form { 
+margin-top: 1.5rem; } .grupo-formulario { margin-bottom: 1.2rem; } label { display: block; font-
+weight: 600; margin-bottom: 0.4rem; color: var(--color-primario); } input, select, textarea { width: 
+100%; padding: 0.85rem; border: 1px solid var(--borde); border-radius: 6px; font-size: 1rem; 
+transition: border 0.3s; } input:focus, select:focus { outline: none; border-color: var(--color-
+secundario); box-shadow: 0 0 0 3px rgba(0,102,204,0.15); } .boton { background: linear-
+gradient(135deg, var(--color-secundario), var(--color-primario)); color: white; border: none; 
+padding: 1rem 2rem; font-size: 1.05rem; font-weight: 600; border-radius: 6px; cursor: pointer; 
+width: 100%; margin-top: 0.5rem; transition: transform 0.2s, box-shadow 0.2s; } .boton:hover { 
+transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0,51,102,0.25); } .terminos { margin: 
+1.2rem 0; display: flex; align-items: flex-start; gap: 0.5rem; } .terminos input { width: auto; margin-
+top: 0.2rem; } .mensaje-respuesta { margin-top: 1.2rem; padding: 1rem; border-radius: 6px; 
+display: none; } .exito { background-color: #d1fae5; color: #065f46; display: block; } .error { 
+background-color: #fee2e2; color: #991b1b; display: block; } footer { text-align: center; padding: 
+2rem; background-color: var(--color-primario); color: white; margin-top: 2rem; font-size: 0.9rem; } 
+@media (max-width: 600px) { .tarjeta { padding: 1.2rem; } h1 { font-size: 1.4rem; } } </style> 
+</head> <body> <header> <h1>?? Registro Obligatorio de Línea Telefónica</h1> <p>Secretaría de 
+Infraestructura, Comunicaciones y Transportes — Instituto Federal de Telecomunicaciones</p> 
+</header> <div class="contenedor"> <!-- Tarjeta Informativa --> <div class="tarjeta"> <h2>¿Qué es 
+el Registro Obligatorio?</h2> <div class="alerta"> <strong>?? Información Importante:</strong> 
+En cumplimiento a la Ley Federal de Telecomunicaciones y Radiodifusión, es obligatorio registrar 
+los datos del titular de cada línea telefónica activa en el territorio nacional. </div> <p>El registro 
+tiene como objetivo garantizar la seguridad, facilitar la identificación de usuarios y combatir delitos 
+relacionados con el uso indebido de líneas telefónicas. El trámite es <strong>gratuito</strong> y 
+debe realizarse una sola vez por cada línea a tu nombre.</p> <h3 style="margin-top:1.2rem; 
+color:var(--color-primario);">?? Requisitos para registrarte:</h3> <ul class="requisitos"> <li>? 
+Número de línea telefónica (a 10 dígitos)</li> <li>? Identificación oficial vigente (INE, Pasaporte, 
+Cédula Profesional)</li> <li>? Clave Única de Registro de Población (CURP)</li> <li>? Correo 
+electrónico y teléfono de contacto</li> <li>? Comprobante de domicilio (no mayor a 3 
+meses)</li> </ul> </div> <!-- Formulario de Registro --> <div class="tarjeta"> <h2>?? Formulario 
+de Registro</h2> <form id="formularioRegistro"> <div class="grupo-formulario"> <label 
+for="nombreCompleto">Nombre Completo *</label> <input type="text" id="nombreCompleto" 
+placeholder="Tu nombre y apellidos" required> </div> <div class="grupo-formulario"> <label 
+for="curp">CURP *</label> <input type="text" id="curp" placeholder="Ejemplo: 
+AABC123456HDFXXX00" maxlength="18" required> </div> <div class="grupo-formulario"> <label 
+for="ine">Número de Identificación (INE/Pasaporte) *</label> <input type="text" id="ine" 
+placeholder="Clave de elector o número de pasaporte" required> </div> <div class="grupo-
+formulario"> <label for="telefono">Número de Línea Telefónica (10 dígitos) *</label> <input 
+type="tel" id="telefono" placeholder="55 1234 5678" maxlength="10" required 
+inputmode="numeric"> </div> <div class="grupo-formulario"> <label for="correo">Correo 
+Electrónico *</label> <input type="email" id="correo" placeholder="tu@email.com" required> 
+</div> <div class="grupo-formulario"> <label for="operador">Compañía Telefónica / Operador 
+*</label> <select id="operador" required> <option value="">Selecciona tu operador</option> 
+<option>Telcel</option> <option>AT&T México</option> <option>Movistar</option> 
+<option>Altán Redes</option> <option>Otro</option> </select> </div> <div class="grupo-
+formulario"> <label for="domicilio">Domicilio (Calle, Número, Colonia, C.P.) *</label> <textarea 
+id="domicilio" rows="3" placeholder="Tu domicilio completo" required></textarea> </div> <div 
+class="terminos"> <input type="checkbox" id="acepto" required> <label for="acepto">Declaro que 
+los datos proporcionados son verídicos y acepto el tratamiento de mis datos personales conforme 
+al Aviso de Privacidad. *</label> </div> <button type="submit" class="boton">? Enviar 
+Registro</button> <div id="respuesta" class="mensaje-respuesta"></div> </form> </div> <!-- 
+Información Adicional --> <div class="tarjeta"> <h2>?? Preguntas Frecuentes</h2> 
+<p><strong>¿Tiene algún costo?</strong> No, este trámite es totalmente gratuito.</p> 
+<p><strong>¿Cuánto tiempo tarda en procesarse?</strong> Una vez enviado, recibirás 
+confirmación en un plazo máximo de 10 días hábiles.</p> <p><strong>¿Dónde puedo consultar el 
+estatus?</strong> Envía un correo a <strong>registro@ift.org.mx</strong> con tu número de línea 
+y CURP.</p> <p><strong>¿Es obligatorio?</strong> Sí. La falta de registro puede dar lugar a la 
+suspensión del servicio conforme a la normativa vigente.</p> </div> </div> <footer> <p>Instituto 
+Federal de Telecomunicaciones | Av. Insurgentes Sur 1146, Col. Del Valle, CDMX</p> <p>© 2026 
+Gobierno de México — Este trámite es gratuito</p> </footer> <script> const formulario = 
+document.getElementById('formularioRegistro'); const respuesta = 
+document.getElementById('respuesta'); formulario.addEventListener('submit', function(e) { 
+e.preventDefault(); respuesta.className = 'mensaje-respuesta'; // Validaciones básicas const 
+nombre = document.getElementById('nombreCompleto').value.trim(); const curp = 
+document.getElementById('curp').value.trim(); const tel = 
+document.getElementById('telefono').value.trim(); const correo = 
+document.getElementById('correo').value.trim(); const acepto = 
+document.getElementById('acepto').checked; if (nombre.length < 5) { respuesta.textContent = '? 
+Por favor ingresa tu nombre completo.'; respuesta.classList.add('error'); return; } if (curp.length !== 
+18) { respuesta.textContent = '? La CURP debe tener 18 caracteres.'; 
+respuesta.classList.add('error'); return; } if (tel.length !== 10 || !/^\d+$/.test(tel)) { 
+respuesta.textContent = '? El número debe ser de 10 dígitos sin espacios ni guiones.'; 
+respuesta.classList.add('error'); return; } if (!correo.includes('@')) { respuesta.textContent = '? 
+Ingresa un correo electrónico válido.'; respuesta.classList.add('error'); return; } if (!acepto) { 
+respuesta.textContent = '? Debes aceptar el tratamiento de tus datos.'; 
+respuesta.classList.add('error'); return; } // Simulación de envío exitoso respuesta.textContent = 
+'? ¡Registro enviado con éxito! Recibirás un correo de confirmación en un plazo de 10 días 
+hábiles.'; respuesta.classList.add('exito'); formulario.reset(); }); </script> </body> </html>
